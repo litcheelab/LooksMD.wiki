@@ -53,3 +53,9 @@
 2）四个按键的功能：分别赋予四个按键予它们各自的功能
 3）画布上绘制画面的功能：调用画布绘图的函数进行
 4）画笔的属性调整的功能：RGB与粗细
+
+项目参考的.aia文件可用这个链接下载：[点我下载](https://github.com/litcheelab/LooksMD/blob/master/wiki/%233/paintbot.aia?raw=true)
+
+### 练习
+
+针对你自己的思维导图，进行自己的功能的开发与测试。
