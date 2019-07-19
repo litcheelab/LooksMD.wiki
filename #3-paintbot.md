@@ -13,3 +13,43 @@
 ![](https://github.com/litcheelab/LooksMD/blob/master/wiki/%233/%E7%94%BB%E7%94%BB.jpg?raw=true)
 
 下面按软件开发的 **需求 设计 开发 测试** 四个步骤记录这个项目的开发过程。
+
+
+
+***
+
+
+## 需求
+
+做一个可以对本地的照片进行批注，然后保存的小应用。
+
+## 设计
+
+做这个应用我画的需要的组件以及对应的功能是：
+
+![](https://github.com/litcheelab/LooksMD/blob/master/wiki/%233/%E7%BB%84%E4%BB%B6%E8%AE%BE%E8%AE%A1.png?raw=true)
+
+所在我在APP Inventor当中制作的布局是：
+
+![](https://github.com/litcheelab/LooksMD/blob/master/wiki/%233/%E7%BB%84%E4%BB%B6%E8%AE%BE%E8%AE%A12.png?raw=true)
+
+放大组件的列表看一看：
+
+![](https://github.com/litcheelab/LooksMD/blob/master/wiki/%233/%E7%BB%84%E4%BB%B6%E5%88%97%E8%A1%A8.png?raw=true)
+
+### 练习
+
+制作自己的思维导图，列出组件与功能，然后进行布局。
+
+## 开发与测试
+
+开发与测试是针对组件设计当中一个个组件一个个来进行的，交替进行，所以不可分割。下面是示例项目的完整代码的截图：
+
+![](https://github.com/litcheelab/LooksMD/blob/master/wiki/%233/%E9%80%BB%E8%BE%91%E8%AE%BE%E8%AE%A1.jpg?raw=true)
+
+下面对各个部分的功能进行如下说明：
+
+1）初始化：规定组件的初始状态
+2）四个按键的功能：分别赋予四个按键予它们各自的功能
+3）画布上绘制画面的功能：调用画布绘图的函数进行
+4）画笔的属性调整的功能：RGB与粗细
